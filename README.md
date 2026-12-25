@@ -1,2 +1,2 @@
 # my-profile
-เว็บแนะนำตัวของ Natthaphon Sengsen สร้างด้วย HTML
+เว็บแนะนำตัว สร้างด้วย HTML
