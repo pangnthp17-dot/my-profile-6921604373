@@ -1,2 +1,2 @@
 # my-profile
-เว็บแนะนำตัว <ณัฐพร เส้งเสน> สร้างด้วย HTML 
+เว็บแนะนำตัวของ Natthaphon Sengsen
